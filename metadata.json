@@ -1,0 +1,6 @@
+{
+  "name": "NutriCheck AI",
+  "description": "Your Personal AI Nutrition Coach - Intelligent Nutrition Check, Weight Management, and Healthy Diet Planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
